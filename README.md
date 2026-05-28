@@ -1,5 +1,7 @@
 # Lia Yoonseo Jang
 
+**Portfolio:** https://personal-website-xi-ashy.vercel.app/
+
 Aspiring Product Manager · NYU CS & Economics · Joining Capgemini Invent Aug 2026
 
 I build at the intersection of data, users, and technology. I care about understanding why people behave the way they do — and translating those insights into products that genuinely improve their lives.
