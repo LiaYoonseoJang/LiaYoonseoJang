@@ -22,15 +22,6 @@ I build at the intersection of data, users, and technology. I care about underst
 
 ---
 
-### Projects
-
-- **[Netflix Case Study](https://personal-website-xi-ashy.vercel.app/)** — Reducing decision fatigue through personalized discovery
-- **[Instagram Case Study](https://personal-website-xi-ashy.vercel.app/)** — Rebuilding Gen Z trust through algorithm transparency
-- **[EconoBot](https://econobot-news-summarizer-3cygyveivxsjkfgz8smql2.streamlit.app/)** — AI-powered economic news summarizer
-- **[Minini MBTI Test](https://mbti-test-ashen.vercel.app/)** — Interactive campaign quiz for LINE FRIENDS x Gongcha
-
----
-
 ### Skills
 
 `Python` `SQL` `Tableau` `React` `Figma` `A/B Testing` `User Research` `Product Roadmapping` `Agile`
